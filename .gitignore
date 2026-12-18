@@ -1,0 +1,4 @@
+# Persönliche Daten nie committen
+liftlog-plan*.json
+liftlog-backup*.json
+.DS_Store
