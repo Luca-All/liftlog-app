@@ -2,3 +2,5 @@
 liftlog-plan*.json
 liftlog-backup*.json
 .DS_Store
+__pycache__/
+*.pyc
