@@ -27,7 +27,7 @@ This repository includes a GitHub Actions workflow at `.github/workflows/pages.y
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
 3. Make the repository public if you are using GitHub Free. GitHub Pages sites are publicly accessible.
 4. Push to `main` or run the **Deploy to GitHub Pages** workflow manually from the Actions tab.
-5. The published URL will be `https://luca-all.github.io/liftlog/`.
+5. The published URL will be `https://luca-all.github.io/liftlog-app/`.
 
 ## Install on iPhone
 
