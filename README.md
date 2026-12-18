@@ -5,6 +5,7 @@ A modern, offline-ready workout tracker for logging sets, reps, weights, and RIR
 ## Features
 
 - Bring your own training plan: import a `liftlog-plan.json` file, which is stored only on your device
+- Includes a Claude skill that creates an evidence-based plan with you and exports it for LiftLog
 - Highlights the workout that is next in your rotation and prefills your last weights
 - Log weight, repetitions, and reps in reserve (RIR) for every set
 - Check off exercises and use the built-in rest timer
@@ -42,6 +43,34 @@ This repository includes a GitHub Actions workflow at `.github/workflows/pages.y
 
 Serve this directory over localhost (rather than opening `index.html` as a file) to test the service worker and installability.
 
+## Create a training plan with Claude
+
+The folder [`skills/liftlog-trainingsplan`](skills/liftlog-trainingsplan) contains a Claude skill that builds an evidence-based training plan with you and exports it as `liftlog-plan.json`:
+
+1. **Safety check** based on the PAR-Q+ (with a referral to a doctor or physiotherapist if needed).
+2. **Interview** about your goal, experience, time budget, equipment, endurance training and preferences.
+3. **Plan design** using current meta-analyses on weekly volume, frequency, load, proximity to failure (RIR), rest intervals and concurrent training (sources listed in the skill).
+4. **Review** of the draft as a table until you are happy with it.
+5. **Export** as `liftlog-plan.json`, checked with `scripts/validate_plan.py`.
+
+How to use it:
+
+- **Claude (app or web):** Zip the `liftlog-trainingsplan` folder and add it as a custom skill in your Claude settings. Then ask, for example: *„Erstelle mir einen Trainingsplan für LiftLog.“*
+- **Claude Code:** Copy the folder to `~/.claude/skills/` (or `.claude/skills/` in a project) and ask the same.
+- **Existing plan:** Attach your current `liftlog-plan.json` and ask for changes. The skill keeps existing IDs so LiftLog still matches your history and last weights.
+
+Import the result in LiftLog via **Datei importieren** (or **Regeln → Plan ersetzen**).
+
+The skill does not replace medical, physiotherapy or nutrition advice.
+
 ## Plan file format
 
-A plan file is JSON with `liftlogPlan`, `name`, `description`, `workouts` (in rotation order; each with `id`, `name`, `short`, `duration`, `sets`, `description` and `exercises`), optional `schedules`, `keyRule`, `rules` and `durationNote`. Keep your own plan file out of this repository.
+The full format is documented in [`skills/liftlog-trainingsplan/plan-format.md`](skills/liftlog-trainingsplan/plan-format.md), with a generic example in [`beispiel-plan.json`](skills/liftlog-trainingsplan/beispiel-plan.json). In short: `liftlogPlan`, `name`, `description`, `workouts` (in rotation order; each with `id`, `name`, `short`, `duration`, `sets`, `description` and `exercises`), optional `schedules`, `keyRule`, `rules` and `durationNote`.
+
+Validate a plan file with:
+
+```sh
+python3 skills/liftlog-trainingsplan/scripts/validate_plan.py liftlog-plan.json
+```
+
+Keep your own plan file out of this repository. `.gitignore` excludes `liftlog-plan*.json` and `liftlog-backup*.json`.

@@ -1,0 +1,302 @@
+{
+  "liftlogPlan": 1,
+  "name": "Ganzkörper A/B (Beispiel)",
+  "description": "Zwei Ganzkörpereinheiten im Wechsel, ergänzt durch lockeres Laufen",
+  "workouts": [
+    {
+      "id": "ganzkoerper-a",
+      "name": "Tag 1 · Ganzkörper A",
+      "short": "Ganzkörper A",
+      "description": "Kniebeuge und Bankdrücken als Schwerpunkt, dazu Rudern und Isolationsübungen.",
+      "duration": 46,
+      "sets": 13,
+      "exercises": [
+        {
+          "id": "a-aufwaermen",
+          "n": 1,
+          "name": "Aufwärmen (Rad oder Crosstrainer)",
+          "sets": 0,
+          "reps": "5 min",
+          "weightLabel": "–",
+          "weight": "",
+          "mode": "none",
+          "rest": 0,
+          "duration": 6,
+          "progression": "–",
+          "tips": "Locker, nur warm werden.",
+          "warmup": 0,
+          "kind": "warmup"
+        },
+        {
+          "id": "a-kniebeuge",
+          "n": 2,
+          "name": "Kniebeuge (Langhantel)",
+          "sets": 3,
+          "reps": "6–10",
+          "weightLabel": "Testen: 10 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 150,
+          "duration": 11.9,
+          "progression": "+5 kg, wenn 3×10",
+          "tips": "Hüfte mindestens auf Kniehöhe, Knie folgen den Zehen, Rücken neutral.",
+          "warmup": 2
+        },
+        {
+          "id": "a-bankdruecken",
+          "n": 3,
+          "name": "Bankdrücken (Langhantel)",
+          "sets": 3,
+          "reps": "6–10",
+          "weightLabel": "Testen: 10 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 150,
+          "duration": 10.3,
+          "progression": "+2,5 kg, wenn 3×10",
+          "tips": "Schulterblätter zusammen, Stange zur unteren Brust, Füße fest am Boden.",
+          "warmup": 1
+        },
+        {
+          "id": "a-rudern",
+          "n": 4,
+          "name": "Rudern sitzend (Kabel)",
+          "sets": 3,
+          "reps": "8–12",
+          "weightLabel": "Testen: 12 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 120,
+          "duration": 8.0,
+          "progression": "+2,5 kg, wenn 3×12",
+          "tips": "Oberkörper ruhig, zum Bauchnabel ziehen, Schulterblätter zusammen.",
+          "warmup": 0
+        },
+        {
+          "id": "a-beinbeuger",
+          "n": 5,
+          "name": "Beinbeuger (Maschine)",
+          "sets": 2,
+          "reps": "10–15",
+          "weightLabel": "Testen: 15 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 90,
+          "duration": 5.2,
+          "progression": "+2,5 kg, wenn 2×15",
+          "tips": "Langsam ablassen, Hüfte bleibt am Polster.",
+          "warmup": 0
+        },
+        {
+          "id": "a-seitheben",
+          "n": 6,
+          "name": "Seitheben (Kurzhantel)",
+          "sets": 2,
+          "reps": "12–20",
+          "weightLabel": "Testen: 20 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "volumeMultiplier": 2,
+          "unitLabel": "je Hand",
+          "rest": 60,
+          "duration": 5.1,
+          "progression": "+1 kg je Hand, wenn 2×20",
+          "tips": "Arme bis Schulterhöhe, kein Schwung.",
+          "warmup": 0
+        }
+      ]
+    },
+    {
+      "id": "ganzkoerper-b",
+      "name": "Tag 2 · Ganzkörper B",
+      "short": "Ganzkörper B",
+      "description": "Hüftbeugung und Schulterdrücken als Schwerpunkt, dazu Latzug und Beinpresse.",
+      "duration": 47,
+      "sets": 13,
+      "exercises": [
+        {
+          "id": "b-aufwaermen",
+          "n": 1,
+          "name": "Aufwärmen (Rad oder Crosstrainer)",
+          "sets": 0,
+          "reps": "5 min",
+          "weightLabel": "–",
+          "weight": "",
+          "mode": "none",
+          "rest": 0,
+          "duration": 6,
+          "progression": "–",
+          "tips": "Locker, nur warm werden.",
+          "warmup": 0,
+          "kind": "warmup"
+        },
+        {
+          "id": "b-rumaenisch",
+          "n": 2,
+          "name": "Rumänisches Kreuzheben (Langhantel)",
+          "sets": 3,
+          "reps": "8–12",
+          "weightLabel": "Testen: 12 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 150,
+          "duration": 10.7,
+          "progression": "+5 kg, wenn 3×12",
+          "tips": "Hüfte nach hinten schieben, Rücken neutral, Stange nah am Bein.",
+          "warmup": 1
+        },
+        {
+          "id": "b-schulterdruecken",
+          "n": 3,
+          "name": "Schulterdrücken (Kurzhantel, sitzend)",
+          "sets": 3,
+          "reps": "8–12",
+          "weightLabel": "Testen: 12 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "volumeMultiplier": 2,
+          "unitLabel": "je Hand",
+          "rest": 120,
+          "duration": 8.0,
+          "progression": "+2 kg je Hand, wenn 3×12",
+          "tips": "Mit Lehne, kein Hohlkreuz, Hanteln bis Ohrhöhe ablassen.",
+          "warmup": 0
+        },
+        {
+          "id": "b-latzug",
+          "n": 4,
+          "name": "Latzug (Kabel)",
+          "sets": 3,
+          "reps": "8–12",
+          "weightLabel": "Testen: 12 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 120,
+          "duration": 8.0,
+          "progression": "+2,5 kg, wenn 3×12",
+          "tips": "Zur oberen Brust ziehen, nicht mit Schwung zurücklehnen.",
+          "warmup": 0
+        },
+        {
+          "id": "b-beinpresse",
+          "n": 5,
+          "name": "Beinpresse",
+          "sets": 2,
+          "reps": "10–15",
+          "weightLabel": "Testen: 15 saubere Wdh mit 2 Wdh Reserve",
+          "weight": "",
+          "mode": "external",
+          "rest": 120,
+          "duration": 5.7,
+          "progression": "+5 kg, wenn 2×15",
+          "tips": "Unterer Rücken bleibt am Polster, Knie nicht ganz durchstrecken.",
+          "warmup": 0
+        },
+        {
+          "id": "b-plank",
+          "n": 6,
+          "name": "Unterarmstütz",
+          "sets": 2,
+          "reps": "30–60",
+          "weightLabel": "Körpergewicht",
+          "weight": "",
+          "mode": "bodyweight",
+          "rest": 60,
+          "duration": 9.0,
+          "progression": "+10 s, wenn 2×60 s",
+          "tips": "Körper in einer Linie, Bauch und Gesäß fest. Wdh = Sekunden.",
+          "warmup": 0
+        }
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "A",
+      "title": "Variante A",
+      "subtitle": "2× Kraft + 2× Laufen",
+      "duration": "2 h 53 min",
+      "hours": "2,88 h",
+      "note": "Zwei Krafteinheiten mit mindestens einem Tag Abstand, dazu zwei lockere Läufe.",
+      "extraNote": "Laufumfang höchstens um etwa 10 % pro Woche steigern.",
+      "days": [
+        {
+          "day": "Mo",
+          "type": "strength",
+          "title": "Ganzkörper A",
+          "min": 46,
+          "note": ""
+        },
+        {
+          "day": "Di",
+          "type": "rest",
+          "title": "Ruhe",
+          "min": null,
+          "note": ""
+        },
+        {
+          "day": "Mi",
+          "type": "run",
+          "title": "Laufen locker",
+          "min": 35,
+          "note": "Unterhaltungstempo."
+        },
+        {
+          "day": "Do",
+          "type": "strength",
+          "title": "Ganzkörper B",
+          "min": 47,
+          "note": ""
+        },
+        {
+          "day": "Fr",
+          "type": "rest",
+          "title": "Ruhe",
+          "min": null,
+          "note": ""
+        },
+        {
+          "day": "Sa",
+          "type": "run",
+          "title": "Laufen locker oder Rad",
+          "min": 45,
+          "note": "Locker, kein harter Lauf vor dem Krafttag."
+        },
+        {
+          "day": "So",
+          "type": "rest",
+          "title": "Ruhe",
+          "min": null,
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "keyRule": {
+    "title": "Trainiere mit 1–2 Wiederholungen in Reserve.",
+    "desc": "Jeder Arbeitssatz endet, wenn noch 1–2 saubere Wiederholungen möglich wären. Muskelversagen ist für den Muskelaufbau nicht nötig."
+  },
+  "rules": [
+    {
+      "title": "Rotation",
+      "desc": "Ganzkörper A und B im Wechsel, mindestens ein Ruhetag zwischen zwei Krafteinheiten."
+    },
+    {
+      "title": "Reihenfolge",
+      "desc": "Große Mehrgelenksübungen zuerst, Isolationsübungen danach."
+    },
+    {
+      "title": "Steigerung",
+      "desc": "Erst Wiederholungen steigern. Schaffst du in allen Sätzen die obere Grenze, erhöhst du beim nächsten Mal das Gewicht."
+    },
+    {
+      "title": "Gleiche Gewichte",
+      "desc": "Alle Arbeitssätze einer Übung mit demselben Gewicht."
+    },
+    {
+      "title": "Stillstand",
+      "desc": "Drei Einheiten in Folge kein Fortschritt: Gewicht um etwa 10 % senken und neu aufbauen."
+    }
+  ],
+  "durationNote": "Planzeiten: 4 s pro Wiederholung, Pausen zwischen den Sätzen, 10 Wdh plus 60 s Pause je Aufwärmsatz und etwa 2 Minuten für Einstellen und Wechsel pro Übung."
+}
